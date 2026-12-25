@@ -464,7 +464,7 @@ export default function HeroAnimation() {
           .ha-container {
             height: 80%;
             width: 90%;
-            left: -5%;
+            left: -6%;
           }
 
           .ha-scene {
