@@ -12,6 +12,58 @@
   --sans: "Manrope", sans-serif;
 }
 
+:root,
+:root[data-theme="dark"] {
+  --bg-canvas: #0c0c0a;
+  --surface-pill: rgba(24, 23, 20, 0.78);
+  --text-primary: #f4efe4;
+  --accent-gold: #dfc076;
+  --border-subtle: rgba(223, 192, 118, 0.26);
+}
+
+:root[data-theme="light"] {
+  --bg-canvas: #f7f4ec;
+  --surface-pill: rgba(255, 255, 255, 0.82);
+  --text-primary: #171613;
+  --accent-gold: #9e7622;
+  --border-subtle: rgba(158, 118, 34, 0.28);
+}
+
+:root[data-theme="gold"] {
+  --bg-canvas: #17130b;
+  --surface-pill: rgba(41, 33, 17, 0.82);
+  --text-primary: #fff3d1;
+  --accent-gold: #f5d27a;
+  --border-subtle: rgba(245, 210, 122, 0.42);
+}
+
+html,
+body {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  transition: background-color 260ms ease, color 260ms ease;
+}
+
+/* Optional iris reveal when switching themes */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+  animation: themeIrisIn 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes themeIrisIn {
+  from {
+    clip-path: circle(0px at var(--wipe-x, 90%) var(--wipe-y, 40px));
+  }
+  to {
+    clip-path: circle(150vmax at var(--wipe-x, 90%) var(--wipe-y, 40px));
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -124,6 +176,7 @@ button {
   background: var(--gold);
   color: var(--bg);
 }
+
 
 .menu-button {
   display: none;
@@ -2647,5 +2700,129 @@ h2 em,
     width: 100%;
     max-width: 100%;
     overflow: hidden;
+  }
+}
+
+/* =========================================================
+   3-MODE THEME SYSTEM (DARK / LIGHT / GOLD)
+   ========================================================= */
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #10130f;
+  --panel: #171c16;
+  --panel2: #1d241c;
+  --section-alt: #141914;
+  --nav-bg: rgba(16, 19, 15, 0.88);
+  --text: #f0eee5;
+  --muted: #a5a99c;
+  --gold: #d9b77b;
+  --line: rgba(217, 183, 123, 0.19);
+  --surface-pill: rgba(24, 23, 20, 0.82);
+  --card-shadow: rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme="light"] {
+  --bg: #f6f3eb;
+  --panel: #ffffff;
+  --panel2: #efeae0;
+  --section-alt: #ece7dc;
+  --nav-bg: rgba(246, 243, 235, 0.9);
+  --text: #171915;
+  --muted: #5c6055;
+  --gold: #9b7322;
+  --line: rgba(155, 115, 34, 0.24);
+  --surface-pill: rgba(255, 255, 255, 0.88);
+  --card-shadow: rgba(23, 25, 21, 0.08);
+}
+
+:root[data-theme="gold"] {
+  --bg: #19140a;
+  --panel: #241d10;
+  --panel2: #2e2514;
+  --section-alt: #1f190d;
+  --nav-bg: rgba(25, 20, 10, 0.9);
+  --text: #fff2cf;
+  --muted: #d1bc88;
+  --gold: #f2cf78;
+  --line: rgba(242, 207, 120, 0.32);
+  --surface-pill: rgba(46, 37, 20, 0.88);
+  --card-shadow: rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme],
+html[data-theme] body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.nav {
+  background: var(--nav-bg);
+}
+
+.toolkit-section,
+.explorer-section,
+.github-section {
+  background: var(--section-alt);
+}
+
+.explorer-card {
+  background: var(--panel);
+}
+
+.explorer-detail {
+  background: var(--panel2);
+}
+
+.explorer-visual,
+.github-section .github-graph-card {
+  background: var(--panel);
+}
+
+.flow-node,
+.work-section .project-window {
+  background: var(--panel2);
+}
+
+.contact-form,
+.education-card,
+.services-grid article {
+  background: var(--panel);
+  box-shadow: 0 18px 40px var(--card-shadow);
+}
+
+.work-section .project-preview-frame,
+.work-section .project-card.campus .project-preview-frame,
+.work-section .project-card.auction .project-preview-frame,
+.work-section .project-card.playlog .project-preview-frame {
+  background: linear-gradient(165deg, var(--panel2) 0%, var(--panel) 100%);
+}
+
+.availability-banner {
+  background: linear-gradient(90deg, rgba(217, 183, 123, 0.12), var(--panel) 60%);
+}
+
+.about-float {
+  background: var(--panel);
+  color: var(--text);
+}
+
+@media (max-width: 760px) {
+  .nav-links {
+    background: var(--bg);
+  }
+}
+
+@media (min-width: 761px) {
+  .nav-inner > button,
+  .nav-inner [class*="theme"] button,
+  button[aria-label*="theme" i],
+  button[title*="theme" i] {
+    position: fixed;
+    width: 44px;
+    height: 44px;
+    bottom: 0px;
+    right: 180px;
+    z-index: 60;
   }
 }

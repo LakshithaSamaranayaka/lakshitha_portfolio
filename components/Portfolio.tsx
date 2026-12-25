@@ -11,6 +11,8 @@ import {
 import { motion } from "framer-motion";
 import HeroAnimation from "./HeroAnimation";
 import TechnologySection from "./sections/TechnologySection";
+import ScrollLine from "./ScrollLine";
+import ThemeSwitcher from "./ThemeSwitcher";
 import {
   SiGithub,
   SiJavascript,
@@ -484,6 +486,7 @@ export default function Portfolio() {
 
   return (
     <main>
+      <ScrollLine/>
       {/* NAVIGATION */}
 
       <motion.header
@@ -509,6 +512,7 @@ export default function Portfolio() {
           <a className="nav-cta" href="#contact">
             Let&apos;s talk <ArrowUpRight size={16} />
           </a>
+          <ThemeSwitcher/>
 
           <button
             className="menu-button"

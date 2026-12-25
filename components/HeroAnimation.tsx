@@ -306,11 +306,11 @@ export default function HeroAnimation() {
 
         .ha-profile-glow {
           position: absolute;
-          width: 230px;
-          height: 260px;
+          width: 330px;
+          height: 460px;
           bottom: 35px;
-          border-radius: 50%;
-          background: rgba(209, 178, 103, 0.13);
+          border-radius: 80%;
+          background: #C6A56B;
           filter: blur(45px);
         }
 
@@ -462,11 +462,13 @@ export default function HeroAnimation() {
 
         @media (max-width: 760px) {
           .ha-container {
-            height: 490px;
+            height: 80%;
+            width: 90%;
+            left: -5%;
           }
 
           .ha-scene {
-            transform: scale(0.85);
+            transform: scale(0.77);
           }
         }
 
