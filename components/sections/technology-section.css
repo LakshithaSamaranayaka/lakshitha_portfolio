@@ -1,0 +1,479 @@
+.technology-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #f4f0e6;
+  right: 0%;
+}
+
+.technology-background-glow {
+  position: absolute;
+  z-index: -1;
+  width: 650px;
+  height: 650px;
+  top: 22%;
+  left: 15%;
+  border-radius: 50%;
+  background: rgba(143, 161, 103, 0.055);
+  filter: blur(110px);
+  pointer-events: none;
+}
+
+.technology-inner {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.technology-category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 17px 0;
+  border-top: 1px solid rgba(198, 166, 106, 0.18);
+  border-bottom: 1px solid rgba(198, 166, 106, 0.18);
+}
+
+.technology-category-bar > span {
+  flex-shrink: 0;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #8f927f;
+}
+
+.technology-category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.technology-category-list button {
+  padding: 9px 13px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: transparent;
+  color: #92978c;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.technology-category-list button:hover,
+.technology-category-list button.active {
+  border-color: rgba(198, 166, 106, 0.4);
+  background: rgba(198, 166, 106, 0.09);
+  color: #e1c58c;
+}
+
+.technology-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(270px, 0.75fr);
+  align-items: center;
+  gap: 45px;
+  padding: 45px 0 35px;
+}
+
+.technology-keyboard-area {
+  min-width: 0;
+}
+
+.keyboard-top-label,
+.technology-info-top,
+.technology-selector-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e1c58c;
+}
+
+.technology-canvas {
+  position: relative;
+  width: 100%;
+  height: 490px;
+  overflow: visible;
+  cursor: grab;
+}
+
+.technology-canvas:active {
+  cursor: grabbing;
+}
+
+.technology-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+.keyboard-bottom-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: -10px;
+}
+
+.keyboard-status-dot,
+.technology-use-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #c6a66a;
+  box-shadow: 0 0 10px rgba(198, 166, 106, 0.6);
+}
+
+.technology-info-panel {
+  min-height: 405px;
+  padding: 27px;
+  border: 1px solid rgba(198, 166, 106, 0.23);
+  border-radius: 5px;
+  background:
+    linear-gradient(145deg, rgba(40, 49, 39, 0.8), rgba(15, 21, 17, 0.94));
+  box-shadow:
+    0 25px 70px rgba(0, 0, 0, 0.24),
+    inset 0 1px rgba(255, 255, 255, 0.035);
+}
+
+.technology-info-top {
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(198, 166, 106, 0.15);
+  font-size: 9px;
+}
+
+.technology-info-icon {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  margin-top: 27px;
+  border: 1px solid rgba(198, 166, 106, 0.4);
+  border-radius: 5px;
+  background: rgba(198, 166, 106, 0.1);
+  color: #e3c681;
+  font-family: "DM Mono", monospace;
+  font-size: 17px;
+}
+
+.technology-info-category {
+  display: block;
+  margin-top: 20px;
+  color: #b69a63;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.technology-info-panel h3 {
+  margin: 9px 0;
+  color: #f2eee5;
+  font-family: "Manrope", sans-serif;
+  font-size: 29px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.technology-info-description {
+  color: #a5aa9f;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.technology-info-divider {
+  height: 1px;
+  margin: 24px 0;
+  background: rgba(198, 166, 106, 0.15);
+}
+
+.technology-info-label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 9px;
+}
+
+.technology-experience {
+  margin-bottom: 22px;
+  color: #e5ddc9;
+  font-size: 13px;
+}
+
+.technology-use-list {
+  display: grid;
+  gap: 11px;
+}
+
+.technology-use-list > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b9bdb2;
+  font-size: 12px;
+}
+
+.technology-info-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 27px;
+  padding-top: 17px;
+  border-top: 1px solid rgba(198, 166, 106, 0.15);
+  color: #c6a66a;
+  font-size: 9px;
+}
+
+.technology-selector {
+  padding-top: 25px;
+  border-top: 1px solid rgba(198, 166, 106, 0.2);
+}
+
+.technology-selector-heading {
+  margin-bottom: 20px;
+}
+
+.technology-selector-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.technology-selector-list button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 12px;
+  border: 1px solid rgba(198, 166, 106, 0.13);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.018);
+  color: #a5aa9f;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.technology-selector-list button > span {
+  color: #c6a66a;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+}
+
+.technology-selector-list button small {
+  font-size: 10px;
+}
+
+.technology-selector-list button:hover,
+.technology-selector-list button.active {
+  border-color: rgba(198, 166, 106, 0.55);
+  background: rgba(198, 166, 106, 0.1);
+  color: #f1e4c7;
+}
+
+@media (max-width: 950px) {
+  .technology-showcase {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .technology-canvas {
+    height: 320px;
+  }
+
+  .technology-info-panel {
+    max-width: none;
+  }
+}
+
+@media (max-width: 650px) {
+  .technology-section {
+    padding: 90px 5% px;
+  }
+
+  .technology-heading {
+    margin-bottom: 40px;
+  }
+
+  .technology-heading h2 {
+    letter-spacing: -2px;
+  }
+
+  .technology-category-bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .technology-category-list {
+    justify-content: flex-start;
+  }
+
+  .technology-showcase {
+    padding-top: 30px;
+  }
+
+  /* 3D keyboard size only */
+  .technology-canvas {
+    height: 210px;
+  }
+
+  .technology-info-panel {
+    padding: 22px;
+  }
+
+  /* Technology indexes only */
+  .technology-selector-list {
+    gap: 5px;
+  }
+
+  .technology-selector-list button {
+    padding: 5px 7px;
+    gap: 5px;
+  }
+
+  .technology-selector-list button > span {
+    font-size: 7.5px;
+  }
+
+  .technology-selector-list button small {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 400px) {
+  /* 3D keyboard size only */
+  .technology-canvas {
+    height: 180px;
+  }
+
+  /* Technology indexes only */
+  .technology-selector-list button {
+    padding: 4px 6px;
+  }
+
+  .technology-selector-list button > span {
+    font-size: 7px;
+  }
+
+  .technology-selector-list button small {
+    font-size: 7.5px;
+  }
+}
+
+.technology-index-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.technology-index-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(18, 19, 24, 0.88);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  color: #f8fafc;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.technology-index-btn.active {
+  background: rgba(39, 39, 42, 0.96);
+}
+
+.technology-index-icon {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.technology-index-logo-scale {
+  transform: scale(0.42);
+  transform-origin: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.technology-index-fallback {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.technology-index-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1;
+  color: rgba(241, 245, 249, 0.92);
+  white-space: nowrap;
+}
+
+.technology-index-btn.active .technology-index-name {
+  color: #ffffff;
+}
+
+.technology-index-kbd {
+  margin-left: 4px;
+  font-family: inherit;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1;
+  color: rgba(148, 163, 184, 0.65);
+  text-transform: uppercase;
+}
+
+@media (max-width: 650px) {
+  .technology-index-list {
+    gap: 6px;
+  }
+
+  .technology-index-btn {
+    gap: 6px;
+    padding: 6px 9px;
+    border-radius: 9px;
+  }
+
+  .technology-index-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .technology-index-logo-scale {
+    transform: scale(0.34);
+  }
+
+  .technology-index-name {
+    font-size: 11px;
+  }
+
+  .technology-index-kbd {
+    margin-left: 1px;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 400px) {
+  .technology-index-btn {
+    padding: 5px 8px;
+  }
+
+  .technology-index-name {
+    font-size: 10.5px;
+  }
+}
