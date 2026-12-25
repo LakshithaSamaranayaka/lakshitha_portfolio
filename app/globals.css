@@ -191,7 +191,7 @@ button {
 }
 
 .eyebrow {
-  color: red;
+  color: var(--gold);
   margin: 20px 0 18px;
 }
 
@@ -2619,5 +2619,33 @@ h2 em,
   .flow-node.current .flow-node-meter::after {
     animation: none;
     transform: scaleX(1);
+  }
+}
+
+/* Mobile horizontal overflow fix */
+@media (max-width: 768px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  main {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  section,
+  .section-wrap {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .ha-container {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
   }
 }
